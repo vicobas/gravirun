@@ -1,0 +1,171 @@
+{
+  "tool_count": 33,
+  "note": "Names and grouping only. The live tools/list response is authoritative for descriptions, parameters and scopes.",
+  "tools": [
+    {
+      "name": "list_recent_workouts",
+      "group": "workout_analysis",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "get_workout_report",
+      "group": "workout_analysis",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "get_workout_chart",
+      "group": "workout_analysis",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "open_workout_route",
+      "group": "workout_analysis",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "list_runs",
+      "group": "public_pilot",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "get_run_kilometers",
+      "group": "public_pilot",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "get_run_report",
+      "group": "public_pilot",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "get_run_samples",
+      "group": "public_pilot",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "send_running_workout_to_garmin",
+      "group": "garmin_workout_management",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "list_gravirun_workouts_in_garmin",
+      "group": "garmin_workout_management",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "remove_gravirun_workout_from_garmin_calendar",
+      "group": "garmin_workout_management",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "replace_gravirun_workout_in_garmin_calendar",
+      "group": "garmin_workout_management",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "open_teams",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "authorize_team_writes",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "view_team",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "create_team",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "preview_team_invitation",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "join_team",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "create_team_invitation",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "share_team_workout",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "set_team_workout_sharing",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "disable_team_workout_sharing",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "revoke_team_workout_share",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "view_workout_discussion",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "post_team_message",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "prepare_shared_workout_review",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "save_plan_version",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "request_team_coach",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "approve_team_coach",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "view_team_plan_draft",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "preview_team_plan",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "save_team_plan_draft",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    },
+    {
+      "name": "publish_team_plan",
+      "group": "teams_and_coaching",
+      "parameters": "Discover the exact argument schema from the live tools/list response after OAuth authorization. Visibility depends on granted scopes."
+    }
+  ]
+}
