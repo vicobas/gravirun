@@ -15,6 +15,38 @@ authorized training data.
 - Builder: Victor Basin on [X](https://x.com/vicobas7) and
   [LinkedIn](https://www.linkedin.com/in/victorbasin/)
 
+## Why I built this
+
+I am Victor Basin. I have worked in IT for over 20 years, mostly DevOps
+and infrastructure, and I have been running for 11 years, four marathons
+so far, training for my first 50 km ultramarathon now.
+
+GraviRun started from a simple annoyance. I ask an AI agent about my
+training, then I switch agents or watches, and the history is gone or
+scattered. So I built gravirun.com: my training history sits in one
+place, and the agent I authorize reads it through MCP.
+
+Garmin is the first source. Each athlete connects their own Garmin
+account with OAuth and approves access themselves. We have Garmin
+Connect Developer Program Starter access, capacity up to 1,000 connected
+users, but I want to be clear: that is capacity, not users. Right now
+it is a small pilot and I approve people manually. Starter also does not
+backfill history from before the connection, and we say that openly on
+the site.
+
+Muse already reads my training in a private staging setup. ChatGPT
+works as a private setup too. Grok is the one I have not verified yet,
+and that is exactly what I want to do in Grok for Builders: build a
+native Grok MCP client, test it end to end myself, and try Grok Build
+and the API as the reasoning layer over my own authorized workout
+history, long runs, splits, heart rate series, and see where it is
+strong and where it breaks.
+
+One thing I care about: reports separate what the watch actually
+recorded from what the agent interprets, and they say when data is
+missing. Runners make decisions from these numbers, so guessing is not
+acceptable.
+
 ## Status, stated plainly
 
 GraviRun is in a limited pilot with manual approval. It is not open
